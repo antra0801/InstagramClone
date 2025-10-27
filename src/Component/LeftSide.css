@@ -1,0 +1,54 @@
+.leftSidePart{
+    position: fixed;
+    width: 189px;
+
+    /* border: 1px solid; */
+}
+
+.logoPart{
+    width: 100px;
+    height: 30px;
+    /* border: 1px solid; */
+    margin-left: 25px;
+
+}
+
+.logoImg{
+    width: 100%;
+}
+
+.navLinkPart{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    /* margin-left: 10px; */
+}
+
+.navLink{
+    display: flex;
+    align-items:center ;
+    /* border: 1px solid; */
+    border-radius: 7px ;
+    cursor: pointer;
+    height: 25px;
+    padding: 10px;
+    margin-bottom: 5px;
+    &:hover{
+        background-color: #ededed;
+    }
+}
+
+.navName{
+    font-weight: 400;
+}
+
+.profile{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.belowPart{
+    margin-top: 20px;
+}

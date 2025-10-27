@@ -1,0 +1,44 @@
+{
+  "story": [
+    {
+      "profileName": "Shah Rukh Khan",
+      "imageUrl": "src/assets/shahrukh.jpg"
+    },
+    {
+      "profileName": "Deepika Padukone",
+      "imageUrl": "src/assets/story.jpg"
+    },
+    {
+      "profileName": "Ranbir Kapoor",
+      "imageUrl": "src/assets/ranbir.jpg"
+    },
+    {
+      "profileName": "Priyanka Chopra",
+      "imageUrl": "src/assets/priyanka.jpg"
+    },
+    {
+      "profileName": "Hrithik Roshan",
+      "imageUrl": "src/assets/hritik.jpg"
+    },
+    {
+      "profileName": "Alia Bhatt",
+      "imageUrl": "src/assets/alia.jpg"
+    },
+    {
+      "profileName": "Salman Khan",
+      "imageUrl": "src/assets/salman.jpg"
+    },
+    {
+      "profileName": "Katrina Kaif",
+      "imageUrl": "src/assets/katrina.jpg"
+    },
+    {
+      "profileName": "Amitabh Bachchan",
+      "imageUrl": "src/assets/amitabh.jpg"
+    },
+    {
+      "profileName": "Kareena Kapoor",
+      "imageUrl": "src/assets/kareena.jpg"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+.App{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+.leftSideHome{
+  flex: 0.155;
+  padding: 25px 10px;
+  /* margin-right: 120px; */
+  /* border: 1px solid; */
+  /* height: 100vh; */
+
+
+ 
+}
+.middleSideHome{
+  flex: 0.6;
+  flex-direction: column;
+  border-left: 1px solid #cfcbcb;
+
+}
+.rightSideHome{
+  flex: 0.245;
+}
+
+@media screen and (min-width: 920px) and (max-width: 1140px) {
+  .rightSideHome{
+    display: none;
+  }
+  .leftSideHome{
+    flex: 0.2;
+  }
+  .middleSideHome{
+    flex: 0.8;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 919px) {
+  .rightSideHome{
+    display: none;
+  }
+  .leftSideHome{
+    flex: none;
+  }
+  .middleSideHome{
+    flex: 1;
+  }
+}

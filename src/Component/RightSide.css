@@ -1,0 +1,74 @@
+.rightSideHome {
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid; */
+    padding-top: 20px;
+    width: 100%;
+}
+.topProfileRight{
+    display: flex;
+    /* border: 1px solid; */
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+}
+.imgDivRightSide{
+    width: 45px;
+    height: 45px;
+    /* border: 1px solid; */
+    border-radius: 100%;
+}
+.imageRightSideProfile{
+    width: 100%;
+    /* border: 1px solid; */
+    border-radius: 100%;
+}
+.userNameBlock{
+    display: flex;
+    /* border: 1px solid; */
+    flex-direction: column;
+}
+.userNameRightSide{
+    font-size: 14px;
+    font-weight: 500;
+}
+.userFullName{
+     color: #999999;
+     font-size: 14px;
+}
+.switchBtn{
+    color: #0095F6;
+    font-weight: 500;
+    font-size: 12px;
+}
+.leftRightProfile{
+    display: flex;
+    gap: 20px;
+}
+.bottomRightSide{
+display: flex;
+flex-direction: column;
+width: 80%;
+
+margin-top: 30px;
+}
+.suggestedBlock{
+display: flex;
+justify-content: space-between;
+color: #999999;
+font-size: 14px;
+font-weight: 600;
+}
+.followBlockRightSide{
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 10;
+}
+.topProfileRightBottomProfile{
+    display: flex;
+    /* border: 1px solid; */
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
